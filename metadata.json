@@ -1,0 +1,6 @@
+{
+  "name": "ARC'26 · Studio Projet NIT",
+  "description": "Espace de sélection, comparaison et préparation de projet pour participer à ARC'26 (IA, Robotique, Cybersécurité) au Numidia Institute of Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
